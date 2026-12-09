@@ -1,0 +1,5 @@
+/data/
+/build/
+/excalibur-gen/
+__pycache__/
+*.pyc
